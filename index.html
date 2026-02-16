@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <title>Junaid | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+
+    <div class="container">
+
+        <nav class="navbar">
+            <div class="box theme">
+                <div class="item" onclick="theme()">
+                    <ion-icon id="lightBtn" name="sunny-outline"></ion-icon>
+                    <ion-icon id="darkBtn" name="moon-outline" style="display: none;"></ion-icon>
+                </div>
+            </div>
+
+            <div class="box nav">
+                <div class="item ">
+                    <a href="#about">
+                        <ion-icon name="person-circle-outline"></ion-icon>
+                        <p>About</p>
+                    </a>
+                    <div class="divider rtl"></div>
+                </div>
+                <div class="item ">
+                    <a href="#skills">
+                        <ion-icon name="dice-outline"></ion-icon>
+                        <p>Skills</p>
+                    </a>
+                    <div class="divider rtl"></div>
+                </div>
+                <div class="item ">
+                    <a href="#experience">
+                        <ion-icon name="business-outline"></ion-icon>
+                        <p>Experience</p>
+                    </a>
+                    <div class="divider rtl"></div>
+                </div>
+                <div class="item ">
+                    <a href="#projects">
+                        <ion-icon name="layers-outline"></ion-icon>
+                        <p>Projects</p>
+                    </a>
+                    <div class="divider rtl"></div>
+                </div>
+                <div class="item ">
+                    <a href="#contact">
+                        <ion-icon name="paper-plane-outline"></ion-icon>
+                        <p>Contact</p>
+                    </a>
+                    <div class="divider rtl"></div>
+                </div>
+            </div>
+        </nav>
+        <div class="box profile">
+
+            <img class="header" src="cover.jpg" alt="">
+            <img class="img" src="Junaid-Pic.png" alt="">
+            <h2>Muhammad Junaid Tariq</h2>
+            <p class="colored">Electronics Engineer</p>
+
+            <ul>
+                <li><a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a></li>
+                <li><a href="#"><ion-icon name="logo-github"></ion-icon></a></li>
+                <li><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                <li><a href="#"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            </ul>
+
+            <div class="footer">
+                <div class="divider rtl"></div>
+                <table>
+                    <tr>
+                        <td><a href="#">My Resume <ion-icon name="file-tray-full-outline"></ion-icon></a></td>
+                        <td><a href="#">Contact Me <ion-icon name="call-outline"></ion-icon></a></td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+        <div class="box content">
+            <div class="wrapper">
+                <h2 id="about">Hey <span class="colored">there!</span>👋🏻</h2>
+                <div class="divider ltr"></div>
+                <p>Electrical Engineering (Electronics) graduate with hands-on experience in <span class="colored">AI/ML, embedded systems, power electronics, IoT, and full-stack development.</span>
+                I have built Real-World projects, including a <span class="colored">Smart EV charger with remote app control, privacy-preserving federated learning & GAN models, zero-trust multi-cloud security, 
+                swarm robotics, high-power SMPS designs, and autonomous systems.</span>
+                Holder of 150+ certifications in AI, cybersecurity, leadership, communication, cloud, and creative technologies.
+                Driven by a growth mindset, strong problem-solving, and a passion for sustainable innovation.
+                Eager to contribute to teams building intelligent hardware-software solutions, electric mobility, secure AI systems, or advanced automation.</p>
+
+                <section class="achievements">
+                    <div>
+                        <h3><ion-icon name="layers-outline"></ion-icon>50+</h3>
+                        <p>Website Designed</p>
+                    </div>
+                    <div>
+                        <h3><ion-icon name="briefcase-outline"></ion-icon>4+</h3>
+                        <p>Years of Experience</p>
+                    </div>
+                    <div>
+                        <h3><ion-icon name="rocket-outline"></ion-icon>40+</h3>
+                        <p>Completed Projects</p>
+                    </div>
+                </section>
+
+                <section class="skills">
+                <h2 id="skills">Skills & <span class="colored">Expertise</span></h2>
+                <div class="divider ltr"></div>
+                
+                    <div class="skills-grid">
+
+                        <div class="skill-card">
+                        <h3>Embedded Systems & EV Engineering</h3>
+                        <p>
+                            ESP32-based systems, EV charging infrastructure,
+                            SMPS-based chargers, IoT control, smart metering,
+                            RS485 communication, sensor integration.
+                        </p>
+                        </div>
+
+                        <div class="skill-card">
+                        <h3>Power Electronics</h3>
+                        <p>
+                            SMPS design, EV charger topologies,
+                            buck/boost converters, protection circuits,
+                            power conversion and safety systems.
+                        </p>
+                        </div>
+
+                        <div class="skill-card">
+                        <h3>Cyber Security</h3>
+                        <p>
+                            Network security, ethical hacking,
+                            penetration testing, vulnerability assessment,
+                            Kali Linux, Wireshark, Metasploit.
+                        </p>
+                        </div>
+
+                        <div class="skill-card">
+                        <h3>Web & Software Development</h3>
+                        <p>
+                            HTML, CSS, JavaScript, MERN stack,
+                            REST APIs, Git & GitHub workflows,
+                            full-stack application development.
+                        </p>
+                        </div>
+
+                        <div class="skill-card">
+                        <h3>Design & Digital Media</h3>
+                        <p>
+                            Adobe Photoshop, Illustrator, InDesign,
+                            UI/UX principles, brand identity systems,
+                            user-focused design.
+                        </p>
+                        </div>
+
+                        <div class="skill-card">
+                        <h3>Tools & Platforms</h3>
+                        <p>
+                            Shopify, Arduino, Raspberry Pi,
+                            PIC microcontrollers, AutoCAD, Multisim.
+                        </p>
+                        </div>
+
+                    </div>
+                </section>
+
+                <h2 id="experience">My <span class="colored">Experience</span></h1>
+                <div class="divider ltr"></div>
+
+                <section class="experiences">
+                    <div class="experience">
+                        <h2>Digital Marketing / Creative Design</h2>
+                        <h4>Admark Digital    <span class="date">July 2023 </span> &#x2022; <span class="date">March 2024</span></h4>
+                        <p>&#x2022 Designed and delivered complete creative brand identities for small businesses, 
+                            startups, and e-commerce clients, focusing on modern, responsive, and user-friendly visual systems. <br>
+                        &#x2022 Specialized in UI/UX design for digital platforms using Adobe Photoshop, 
+                            Adobe Illustrator, and Shopify — created high-converting product pages, banners, 
+                            logos, social media kits, packaging mockups, and full store customizations. <br>
+                        &#x2022 Delivered 15+ Shopify stores with pixel-perfect design, mobile optimization, 
+                            fast-loading themes, and integrated branding that improved client conversion rates and brand recognition. <br>
+                        </p>
+                    </div>
+                    <div class="experience">
+                        <h2>Instructor / Technology Trainer</h2>
+                        <h4>Bahria University, Gateway Academy, Global Link    <span class="date">July 2023 </span> &#x2022; <span class="date">March 2024</span></h4>
+                        <p>&#x2022 Trained and mentored 100+ students in hands-on technology courses covering 
+                            Cyber Security (ethical hacking basics, network security, penetration testing tools), 
+                            Website Design & Development (WordPress, Shopify, HTML/CSS/JS), 
+                            and Graphic Design (Photoshop, Illustrator, branding principles). <br>
+                        &#x2022 Designed complete course curricula, practical assignments, live project-based learning modules, 
+                            and assessment systems to bridge theory and real-world application. <br>
+                        &#x2022 Received consistently high student feedback for clear explanations, practical demos, 
+                            and personalized guidance that helped many participants land freelance gigs or entry-level roles. <br>
+                        </p>
+                    </div>
+                    <div class="experience">
+                        <h2>EV Engineer / Embedded Systems Developer</h2>
+                        <h4>National Institute of Electronics    <span class="date">July 2023 </span> &#x2022; <span class="date">Sept 2024</span></h4>
+                        <p>&#x2022 Led the end-to-end design, development, and deployment of a 7.4 kW Level-2 
+                            smart electric vehicle charger compliant with OCPP 1.6 protocol. <br>
+                        &#x2022 Engineered custom high-current SMPS circuit delivering up to 60A at 120V safely, integrated 
+                            ESP32 microcontroller for charging logic, fault detection, authentication, and power control. <br>
+                        &#x2022 Built remote monitoring and control interface using MIT App Inventor (with plans to migrate to Flutter), 
+                            enabling users to start/stop sessions, view real-time status, energy consumption, 
+                            cost estimates, and schedule charging remotely via Wi-Fi. <br>
+                        &#x2022 Project selected as one of the top final-year demonstrations in the department for its 
+                            practical relevance to Pakistan’s growing EV ecosystem. <br>
+                        </p>
+                    </div>
+                    <div class="experience">
+                        <h2>Customer Service Representative (CSR)</h2>
+                        <h4>NDC-BPO (Call Centre)    <span class="date">March 2022 </span> &#x2022; <span class="date">Dec 2023</span></h4>
+                        <p>&#x2022 Handled high-volume inbound and outbound customer interactions, resolving inquiries, 
+                            complaints, and technical issues with professionalism and empathy. <br>
+                        &#x2022 Developed strong skills in effective communication, active listening, problem-solving under pressure, 
+                            and conflict resolution — consistently achieved above-target customer satisfaction scores. <br>
+                        &#x2022 Managed escalation cases, documented interactions accurately, and 
+                            contributed to team knowledge base to improve first-call resolution rates. <br>
+                        </p>
+                    </div>
+
+                </section>
+
+                <h2 id="projects">My <span class="colored">Projects</span></h1>
+                <div class="divider ltr"></div>
+                    <h2>Power Electronics / EV Systems</h2>
+                <section class="projects">
+                    
+                    <div class="project-box">
+                        
+                        <h3>EV Smart Charger with Remote Monitoring</h3>
+                        <p>7.4 kW OCPP 1.6 compliant smart charger – ESP32 + custom high-current SMPS (60A @ 120V) + Flutter/MIT App remote control</p>
+                        <span class="link"><a href="#">Read More</a><ion-icon name="caret-forward-outline"></ion-icon></span>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>High-Current High-Voltage SMPS Design</h3>
+                        <p>2 kW full-bridge SMPS with active PFC, synchronous rectification, >94% efficiency, full protection suite</p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Uninterruptible Power Supply (UPS) System</h3>
+                        <p>1 kVA online pure sine-wave UPS with 4 ms switchover and intelligent battery management</p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Smart Power Distribution System</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Single-Phase Transformer Health Monitoring Kit</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Induction Motor Health Monitoring Kit</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Solar-Powered Smart Street Light with Sensors</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2>Embedded Systems & Robotics</h2>
+                        <h3>Master-Slave Swarm Line-Following Robots</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Advanced Line-Following Robot with PID & Obstacle Avoidance</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3>Autonomous Fire-Fighting Robot</h3>
+                        <p></p>
+                    </div>
+                    <div class="project-box">
+                        <h2></h2>
+                        <h3></h3>
+                        <p></p>
+                    </div>
+                </section>
+
+                <h2 id="contact">Contact <span class="colored">Me</span></h1>
+                <div class="divider ltr"></div>
+
+                <form action="#" class="contact">
+                    <div>
+                        <input type="text" class="input" name="firstname" placeholder="Your Name...">
+                    </div>
+                    <div>
+                        <input type="text" class="input" name="lastname" placeholder="Your Last Name...">
+                    </div>
+                    <div>
+                        <input type="email" class="input" name="email" placeholder="Your Email Address...">
+                    </div>
+                    <div>
+                        <textarea class="input" rows="4" name="subject" placeholder="Write Something..." ></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="submit">SEND</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+    
+            <script>
+                function theme() {
+                const darkBtn = document.getElementById('darkBtn');
+                const lightBtn = document.getElementById('lightBtn');
+
+                document.body.classList.toggle('light');
+
+                if (document.body.classList.contains('light')) {
+                    darkBtn.style.display = 'block';
+                    lightBtn.style.display = 'none';
+                } else {
+                    darkBtn.style.display = 'none';
+                    lightBtn.style.display = 'block';
+                }
+
+            };
+
+            const menuItems = document.querySelectorAll('.nav .item')
+
+                menuItems.forEach(item=> {
+                    item.addEventListener('click', () => {
+                        menuItems.forEach(item => item.classList.remove('active'));
+                        item.classList.add('active');
+                    });
+                });
+            </script>
+
+</body>
+</html>
